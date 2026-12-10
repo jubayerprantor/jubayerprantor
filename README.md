@@ -65,7 +65,7 @@
 
   <a href="https://github.com/jubayerprantor">
     <img
-      src="https://github-readme-streak-stats.herokuapp.com/?user=jubayerprantor&stroke=ffffff&background=000000&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true"
+      src="https://streak-stats.demolab.com/?user=jubayerprantor&stroke=ffffff&background=000000&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&timezone=America%2FChicago"
       height="170"
     />
   </a>
