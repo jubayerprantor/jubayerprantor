@@ -43,32 +43,15 @@ Computer Science major at Dakota State University specializing in AI &amp; Machi
 
 ### Selected Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jubayerprantor/ImageProcessingProject">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-openacc-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/project-openacc-light.svg" />
-          <img src="./assets/project-openacc-dark.svg" alt="OpenACC Image Engine" width="100%" />
-        </picture>
-      </a>
-      <br />
-      <a href="https://printjubayer.com/projects/openacc-image-processing">Case Study &#8599;</a> &middot; <a href="https://github.com/jubayerprantor/ImageProcessingProject">GitHub Repo &#8599;</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/GiveBack2People/designresources">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-design-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/project-design-light.svg" />
-          <img src="./assets/project-design-dark.svg" alt="Design Resources" width="100%" />
-        </picture>
-      </a>
-      <br />
-      <a href="https://printjubayer.com/projects/design-resources">Case Study &#8599;</a> &middot; <a href="https://github.com/GiveBack2People/designresources">GitHub Repo &#8599;</a>
-    </td>
-  </tr>
-</table>
+#### OpenACC Image Engine — *GPU-accelerated image processing & fractal warping*
+Dependency-free C++17 image pipeline accelerated with OpenACC directives, featuring convolution blurs, color-matrix transforms, and a 7-preset Julia-set fractal warp.  
+`C++17` · `OpenACC` · `NVIDIA HPC SDK` · `Netpbm PPM`  
+[Case Study ↗](https://printjubayer.com/projects/openacc-image-processing) · [GitHub Repo ↗](https://github.com/jubayerprantor/ImageProcessingProject)
+
+#### Design Resources — *Open-source directory of 3,900+ creative resources*
+Community-driven directory across 17 categories for designers and developers, built under GiveBack2People with VitePress and Python automation.  
+`VitePress` · `Vue.js` · `Python` · `GitHub Pages`  
+[Case Study ↗](https://printjubayer.com/projects/design-resources) · [GitHub Repo ↗](https://github.com/GiveBack2People/designresources)
 
 <p align="right">
   <a href="https://printjubayer.com/projects">View all projects on printjubayer.com &rarr;</a>
