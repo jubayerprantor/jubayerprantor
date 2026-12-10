@@ -1,50 +1,9 @@
-<<<<<<< HEAD
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
     <img src="./assets/header-dark.svg" alt="Jubayer Al Mahmud — CS @ Dakota State University" width="100%" />
   </picture>
-=======
-# Hi 👋, I'm Jubayer Al Mahmud
-
-### Always building, always learning
-
-🌱 **Currently learning:** Python • C++ • Java
-
-👯 **Looking to collaborate on:** Anything that matters
-
-📫 **Email:** hello@printjubayer.com
-
-👨‍💻 **Portfolio:** https://printjubayer.com/
-
-⚡ **Fun fact:** *⚡ Nothing * 
-
----
-
-## 🌐 Connect with Me
-
-<p align="left">
-  <a href="https://github.com/jubayerprantor" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" height="30" width="40" alt="GitHub"/>
-  </a>
-  <a href="https://dev.to/jubayerprantor" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" height="30" width="40" alt="Dev.to"/>
-  </a>
-  <a href="https://linkedin.com/in/jubayerprantor" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-## 🛠 Languages & Tools
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java" />
->>>>>>> 508811f50b51920e91e85688471c142d471899f5
 </p>
 
 <p align="center">
@@ -78,7 +37,6 @@
   </a>
 </p>
 
-<<<<<<< HEAD
 ### About
 
 Computer Science major at Dakota State University specializing in AI &amp; Machine Learning. I combine clean visual design with practical software engineering—building GPU-accelerated C++ pipelines, from-scratch Python tools, and curated open-source web projects. Currently working on **Study Nexus** and **ASL Practice Coach**.
@@ -189,36 +147,4 @@ Computer Science major at Dakota State University specializing in AI &amp; Machi
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
     <img src="./assets/stats-dark.svg" alt="GitHub Activity and Insights" width="100%" />
   </picture>
-=======
-### Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,linux" />
-</p>
-
-### Design
-
-<p>
-  <img src="https://skillicons.dev/icons?i=photoshop,illustrator" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/jubayerprantor">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=jubayerprantor&show_icons=true&count_private=true&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=000000&hide_border=true"
-      height="170"
-    />
-  </a>
-
-  <a href="https://github.com/jubayerprantor">
-    <img
-      src="https://streak-stats.demolab.com/?user=jubayerprantor&stroke=ffffff&background=000000&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true&timezone=America%2FChicago"
-      height="170"
-    />
-  </a>
->>>>>>> 508811f50b51920e91e85688471c142d471899f5
 </p>
