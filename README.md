@@ -43,19 +43,12 @@ Computer Science major at Dakota State University specializing in AI &amp; Machi
 
 ### Selected Projects
 
-#### OpenACC Image Engine — *GPU-accelerated image processing & fractal warping*
-Dependency-free C++17 image pipeline accelerated with OpenACC directives, featuring convolution blurs, color-matrix transforms, and a 7-preset Julia-set fractal warp.  
-`C++17` · `OpenACC` · `NVIDIA HPC SDK` · `Netpbm PPM`  
-[Case Study ↗](https://printjubayer.com/projects/openacc-image-processing) · [GitHub Repo ↗](https://github.com/jubayerprantor/ImageProcessingProject)
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **OpenACC Image Engine**<br />*GPU-accelerated image processing &amp; fractal warping* | Dependency-free C++17 image pipeline accelerated with OpenACC directives, featuring convolution blurs, color-matrix transforms, and a 7-preset Julia-set fractal warp. | `C++17` `OpenACC` `NVIDIA HPC SDK` `Netpbm PPM` | [Case Study ↗](https://printjubayer.com/projects/openacc-image-processing)<br />[GitHub Repo ↗](https://github.com/jubayerprantor/ImageProcessingProject) |
+| **Design Resources**<br />*Open-source directory of 3,900+ creative resources* | Community-driven directory across 17 categories for designers and developers, built under GiveBack2People with VitePress and Python automation. | `VitePress` `Vue.js` `Python` `GitHub Pages` | [Case Study ↗](https://printjubayer.com/projects/design-resources)<br />[GitHub Repo ↗](https://github.com/GiveBack2People/designresources) |
 
-#### Design Resources — *Open-source directory of 3,900+ creative resources*
-Community-driven directory across 17 categories for designers and developers, built under GiveBack2People with VitePress and Python automation.  
-`VitePress` · `Vue.js` · `Python` · `GitHub Pages`  
-[Case Study ↗](https://printjubayer.com/projects/design-resources) · [GitHub Repo ↗](https://github.com/GiveBack2People/designresources)
-
-<p align="right">
-  <a href="https://printjubayer.com/projects">View all projects on printjubayer.com &rarr;</a>
-</p>
+[View all projects on printjubayer.com →](https://printjubayer.com/projects)
 
 ### Stack & Tools
 
