@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" width="100%" fill="none">
+  <rect x="0.75" y="0.75" width="538.5" height="238.5" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+  <rect x="28" y="26" width="28" height="3" rx="1.5" fill="#dc2626" />
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="28" y="56" font-size="20" font-weight="700" fill="#1f2328">OpenACC Image Engine</text>
+    <text x="28" y="80" font-size="13.5" font-weight="500" fill="#dc2626">GPU-accelerated image processing &amp; fractal warping</text>
+
+    <text x="28" y="114" font-size="13.5" fill="#424a53">Dependency-free C++17 image pipeline accelerated with</text>
+    <text x="28" y="134" font-size="13.5" fill="#424a53">OpenACC directives, featuring convolution blurs, color-matrix</text>
+    <text x="28" y="154" font-size="13.5" fill="#424a53">transforms, and a 7-preset Julia-set fractal warp.</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#424a53">
+    <rect x="28" y="182" width="62" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
+    <text x="59" y="199" text-anchor="middle">C++17</text>
+
+    <rect x="98" y="182" width="76" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
+    <text x="136" y="199" text-anchor="middle">OpenACC</text>
+
+    <rect x="182" y="182" width="124" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
+    <text x="244" y="199" text-anchor="middle">NVIDIA HPC SDK</text>
+
+    <rect x="314" y="182" width="96" height="26" rx="13" fill="#eaeef2" stroke="#d0d7de" stroke-width="1" />
+    <text x="362" y="199" text-anchor="middle">Netpbm PPM</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f6f8fa" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d0d7de" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="12" fill="url(#bg)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="12" fill="url(#grid)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="12" stroke="#d0d7de" stroke-width="1.5" />
+
+  <g stroke="#dc2626" stroke-opacity="0.22" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 860 28 L 975 28 L 1025 78 L 1144 78" />
+    <path d="M 830 52 L 965 52 L 1015 102 L 1144 102" />
+    <path d="M 885 76 L 955 76 L 1005 126 L 1120 126" />
+    <circle cx="1144" cy="78" r="3" fill="#dc2626" fill-opacity="0.5" stroke="none" />
+    <circle cx="1144" cy="102" r="3" fill="#dc2626" fill-opacity="0.5" stroke="none" />
+    <circle cx="1120" cy="126" r="3" fill="#dc2626" fill-opacity="0.5" stroke="none" />
+  </g>
+
+  <g>
+    <rect x="1008" y="152" width="136" height="50" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+    <path d="M 1022 186 Q 1044 174 1062 182 T 1098 168 T 1128 164" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" />
+    <circle cx="1128" cy="164" r="3" fill="#dc2626" />
+  </g>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="106" font-size="44" font-weight="800" fill="#1f2328" letter-spacing="-0.8">
+      JUBAYER AL MAHMUD<tspan fill="#dc2626">.</tspan>
+    </text>
+    <text x="58" y="146" font-size="18" font-weight="400" fill="#656d76">
+      CS @ Dakota State University <tspan fill="#dc2626">&#8226;</tspan> AI/ML, Parallel Computing &amp; Clean Web Tools
+    </text>
+  </g>
+</svg>

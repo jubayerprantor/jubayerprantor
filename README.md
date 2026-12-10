@@ -1,46 +1,150 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Jubayer
-===============================================================================================================================
-
-Learner - Explorer
-------------------
-
-Forcing my way towards the infinity. Love science & tech. Researcher, learner and a full time explorer. 🔬📝🤖
-
-* 🌍  I'm based in USA
-* ✉️  You can contact me at [jubayerprantor@gmail.com](mailto:jubayerprantor@gmail.com)
-* 🚀  I'm currently working on [designresources](https://jubayerprantor.github.io/designresources/)
-* 🧠  I'm learning Python
-* 🤝  I'm open to collaborating on simple projects
-* ⚡  Fun fact "Kangaroos can't walk backward."🦘
-
-<a href="https://www.github.com/jubayerprantor" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/jubayerprantor?logo=github&style=for-the-badge&color=ffffff&labelColor=000000" /></a><a href="https://www.x.com/jubayerprantor" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/jubayerprantor?logo=twitter&style=for-the-badge&color=ffffff&labelColor=000000"
-/></a>
-
-## 💻 Skills:
-
-
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-dark.svg" alt="Jubayer Al Mahmud — CS @ Dakota State University" width="100%" />
+  </picture>
 </p>
 
+<p align="center">
+  <a href="https://printjubayer.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/printjubayer.com-161b22?style=flat-square&logo=googlechrome&logoColor=c9d1d9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/printjubayer.com-f6f8fa?style=flat-square&logo=googlechrome&logoColor=1f2328" />
+      <img src="https://img.shields.io/badge/printjubayer.com-161b22?style=flat-square&logo=googlechrome&logoColor=c9d1d9" height="26" alt="printjubayer.com" />
+    </picture>
+  </a>
+  <a href="mailto:hello@printjubayer.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/hello%40printjubayer.com-161b22?style=flat-square&logo=gmail&logoColor=c9d1d9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/hello%40printjubayer.com-f6f8fa?style=flat-square&logo=gmail&logoColor=1f2328" />
+      <img src="https://img.shields.io/badge/hello%40printjubayer.com-161b22?style=flat-square&logo=gmail&logoColor=c9d1d9" height="26" alt="hello@printjubayer.com" />
+    </picture>
+  </a>
+  <a href="https://linkedin.com/in/jubayerprantor">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=c9d1d9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-f6f8fa?style=flat-square&logo=linkedin&logoColor=1f2328" />
+      <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=c9d1d9" height="26" alt="LinkedIn" />
+    </picture>
+  </a>
+  <a href="https://dev.to/jubayerprantor">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Dev.to-161b22?style=flat-square&logo=devdotto&logoColor=c9d1d9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Dev.to-f6f8fa?style=flat-square&logo=devdotto&logoColor=1f2328" />
+      <img src="https://img.shields.io/badge/Dev.to-161b22?style=flat-square&logo=devdotto&logoColor=c9d1d9" height="26" alt="Dev.to" />
+    </picture>
+  </a>
+</p>
 
-## 🌐 Socials:
+### About
 
-<p align="left"> <a href="https://www.behance.com/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance.svg" width="32" height="32" /> </picture> </a> <a href="https://www.dev.to/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" /> </picture> </a> <a href="https://discord.com/users/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.dribbble.com/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" width="32" height="32" /> </picture> </a> <a href="https://www.facebook.com/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://jubayerprantor.hashnode.dev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.polywork.com/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/polywork-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/polywork.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/polywork.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.net/@jubayerprantor" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a></p>
+Computer Science major at Dakota State University specializing in AI &amp; Machine Learning. I combine clean visual design with practical software engineering—building GPU-accelerated C++ pipelines, from-scratch Python tools, and curated open-source web projects. Currently working on **Study Nexus** and **ASL Practice Coach**.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=jubayerprantor&theme=dark&no-frame=false&no-bg=false&margin-w=4)
+### Selected Projects
 
-## 📊 GitHub Stats:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jubayerprantor/ImageProcessingProject">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-openacc-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/project-openacc-light.svg" />
+          <img src="./assets/project-openacc-dark.svg" alt="OpenACC Image Engine" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <a href="https://printjubayer.com/projects/openacc-image-processing">Case Study &#8599;</a> &middot; <a href="https://github.com/jubayerprantor/ImageProcessingProject">GitHub Repo &#8599;</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GiveBack2People/designresources">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-design-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/project-design-light.svg" />
+          <img src="./assets/project-design-dark.svg" alt="Design Resources" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <a href="https://printjubayer.com/projects/design-resources">Case Study &#8599;</a> &middot; <a href="https://github.com/GiveBack2People/designresources">GitHub Repo &#8599;</a>
+    </td>
+  </tr>
+</table>
 
-<a href="http://www.github.com/jubayerprantor"><img src="https://github-readme-stats.vercel.app/api?username=jubayerprantor&show_icons=true&hide=&count_private=true&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=000000&hide_border=true&show_icons=true" alt="jubayerprantor's GitHub stats" /></a>
+<p align="right">
+  <a href="https://printjubayer.com/projects">View all projects on printjubayer.com &rarr;</a>
+</p>
 
-<a href="http://www.github.com/jubayerprantor"><img src="https://github-readme-streak-stats.herokuapp.com/?user=jubayerprantor&stroke=ffffff&background=000000&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+### Stack & Tools
 
-<a href="https://github.com/jubayerprantor" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jubayerprantor&langs_count=10&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-f6f8fa?style=flat-square&logo=python&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9" height="28" alt="Python" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C%2B%2B-f6f8fa?style=flat-square&logo=cplusplus&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=c9d1d9" height="28" alt="C++" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C-f6f8fa?style=flat-square&logo=c&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=c9d1d9" height="28" alt="C" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=sharp&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C%23-f6f8fa?style=flat-square&logo=sharp&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=sharp&logoColor=c9d1d9" height="28" alt="C#" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OpenMP%20%2F%20OpenACC-161b22?style=flat-square&logo=nvidia&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/OpenMP%20%2F%20OpenACC-f6f8fa?style=flat-square&logo=nvidia&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/OpenMP%20%2F%20OpenACC-161b22?style=flat-square&logo=nvidia&logoColor=c9d1d9" height="28" alt="OpenMP / OpenACC" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Linux-f6f8fa?style=flat-square&logo=linux&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c9d1d9" height="28" alt="Linux" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Git-f6f8fa?style=flat-square&logo=git&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" height="28" alt="Git" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&logo=githubactions&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub%20Actions-f6f8fa?style=flat-square&logo=githubactions&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&logo=githubactions&logoColor=c9d1d9" height="28" alt="GitHub Actions" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Sanity-161b22?style=flat-square&logo=sanity&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Sanity-f6f8fa?style=flat-square&logo=sanity&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/Sanity-161b22?style=flat-square&logo=sanity&logoColor=c9d1d9" height="28" alt="Sanity" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/VitePress-161b22?style=flat-square&logo=vitepress&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/VitePress-f6f8fa?style=flat-square&logo=vitepress&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/VitePress-161b22?style=flat-square&logo=vitepress&logoColor=c9d1d9" height="28" alt="VitePress" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Photoshop-161b22?style=flat-square&logo=adobephotoshop&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Photoshop-f6f8fa?style=flat-square&logo=adobephotoshop&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/Photoshop-161b22?style=flat-square&logo=adobephotoshop&logoColor=c9d1d9" height="28" alt="Photoshop" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Illustrator-161b22?style=flat-square&logo=adobeillustrator&logoColor=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Illustrator-f6f8fa?style=flat-square&logo=adobeillustrator&logoColor=1f2328" />
+    <img src="https://img.shields.io/badge/Illustrator-161b22?style=flat-square&logo=adobeillustrator&logoColor=c9d1d9" height="28" alt="Illustrator" />
+  </picture>
+</p>
 
-## 🔝 Top Repositories
+### Activity & Insights
 
-<div width="100%" align="center"><a href="https://github.com/jubayerprantor/designresources" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=jubayerprantor&repo=designresources&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=000000&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-dark.svg" alt="GitHub Activity and Insights" width="100%" />
+  </picture>
+</p>
